@@ -1,0 +1,164 @@
+.pet-care {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pet-care-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pet-care-header h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.pet-care-header p {
+  color: #7f8c8d;
+  font-size: 1.2rem;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.pet-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.pet-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.pet-card.selected {
+  border-color: #4a90e2;
+}
+
+.pet-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.pet-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.pet-card:hover .pet-image img {
+  transform: scale(1.05);
+}
+
+.pet-info {
+  padding: 20px;
+}
+
+.pet-info h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.pet-info p {
+  color: #7f8c8d;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.learn-more {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+
+.learn-more i {
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+}
+
+.learn-more:hover {
+  color: #357abd;
+}
+
+.learn-more:hover i {
+  transform: translateX(5px);
+}
+
+.pet-detail {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+}
+
+.pet-detail h2 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.care-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.care-section {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.care-section:hover {
+  transform: translateY(-5px);
+}
+
+.care-section h3 {
+  color: #4a90e2;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.care-section p {
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .pet-care {
+    padding: 40px 15px;
+  }
+  
+  .pet-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .pet-detail {
+    padding: 20px;
+  }
+  
+  .care-sections {
+    grid-template-columns: 1fr;
+  }
+}

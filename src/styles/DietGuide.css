@@ -1,0 +1,220 @@
+.diet-guide {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.diet-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.diet-header h1 {
+  color: var(--dark-color);
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.diet-header p {
+  color: var(--text-light);
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.diet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.diet-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.diet-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.diet-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.diet-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.diet-card:hover .diet-image img {
+  transform: scale(1.1);
+}
+
+.diet-content {
+  padding: 25px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.diet-content h2 {
+  color: var(--primary-color);
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.diet-description {
+  color: var(--text-light);
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.diet-content h3 {
+  color: var(--dark-color);
+  margin: 15px 0 10px;
+  font-size: 1.3rem;
+}
+
+.diet-points {
+  margin: 0 0 20px;
+  padding-left: 20px;
+}
+
+.diet-points li {
+  margin-bottom: 8px;
+  color: var(--text-light);
+  line-height: 1.6;
+  position: relative;
+}
+
+.diet-points li::before {
+  content: '•';
+  color: var(--primary-color);
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+.learn-more {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  transition: var(--transition);
+}
+
+.learn-more i {
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.learn-more:hover {
+  color: var(--dark-color);
+}
+
+.learn-more:hover i {
+  transform: translateX(5px);
+}
+
+.diet-tips {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 50px 30px;
+  margin-top: 60px;
+}
+
+.diet-tips h2 {
+  text-align: center;
+  color: var(--dark-color);
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.diet-tips h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: var(--primary-color);
+  border-radius: 2px;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.tip {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: var(--transition);
+  text-align: center;
+}
+
+.tip:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.tip i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.tip h3 {
+  color: var(--dark-color);
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+.tip p {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .diet-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .diet-header h1 {
+    font-size: 2.2rem;
+  }
+  
+  .diet-tips h2 {
+    font-size: 1.8rem;
+  }
+  
+  .tips-grid {
+    grid-template-columns: 1fr;
+  }
+}
